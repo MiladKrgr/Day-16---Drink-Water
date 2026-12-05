@@ -87,7 +87,7 @@ cd "Day 16 - Drink Water"
 # _______________
 
 
-# Project Drink Water 💻
+# Project Drink Water 🥃🧊
 (HTML5 + CSS3 + JavaScript)
 
 ---
